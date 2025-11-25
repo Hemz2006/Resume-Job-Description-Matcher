@@ -1,4 +1,4 @@
-# 📄 README.md — Resume–Job Description Semantic Matcher (Final NLP Project)
+# Resume–Job Description Semantic Matcher (Final NLP Project)
 
 ## 🧠 Overview
 
